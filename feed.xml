@@ -6,7 +6,7 @@
     <description>Retos diarios, guías y novedades del juego FreeCell online para móvil y ordenador.</description>
     <language>es-ES</language>
     <atom:link href="https://pablovdeno-maker.github.io/solitario-freecell-gratis/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 29 Jul 2026 20:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:17:00 GMT</lastBuildDate>
     <item>
       <title>Reto comunitario: 100 jugadores reales de FreeCell</title>
       <link>https://freecell-solitaire-movil.pablovdeno.chatgpt.site/?play=1&amp;utm_source=rss&amp;utm_medium=community&amp;utm_campaign=road_to_100_players</link>
@@ -17,8 +17,8 @@
     <item>
       <title>Reto diario de FreeCell: juega la partida de hoy</title>
       <link>https://freecell-solitaire-movil.pablovdeno.chatgpt.site/?daily=1&amp;play=1&amp;utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=daily_challenge</link>
-      <guid isPermaLink="false">freecell-daily-2026-07-29</guid>
-      <pubDate>Wed, 29 Jul 2026 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">freecell-daily-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 07:17:00 GMT</pubDate>
       <description>La misma distribución para todos. Juega gratis, compara movimientos y vuelve mañana para un reto nuevo.</description>
     </item>
     <item>
