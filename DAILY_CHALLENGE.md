@@ -1,10 +1,12 @@
-# Reto diario de FreeCell — 29 de julio de 2026
+# Reto diario de FreeCell — 13 de diciembre de 2026
 
 Hoy todos los jugadores reciben exactamente el mismo reparto de 52 cartas. El objetivo es completar las cuatro fundaciones utilizando el menor número de movimientos posible.
 
 ## Jugar el mismo reparto
 
-➡️ **[Abrir el reto diario](https://freecell-solitaire-movil.pablovdeno.chatgpt.site/?daily=1&utm_source=github_issue&utm_medium=referral&utm_campaign=daily_challenge_2026_07_29)**
+➡️ **[Abrir el reto diario](https://freecell-solitaire-movil.pablovdeno.chatgpt.site/?daily=1&play=1&utm_source=github_issue&utm_medium=referral&utm_campaign=daily_challenge_2026_12_13)**
+
+**[Play today's FreeCell challenge](https://freecell-solitaire-movil.pablovdeno.chatgpt.site/?daily=1&play=1&utm_source=github_issue&utm_medium=referral&utm_campaign=daily_challenge_2026_12_13&lang=en)**
 
 Al terminar puedes dejar un comentario con:
 
